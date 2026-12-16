@@ -21,7 +21,7 @@
       </a>
     </td>
     <td align="center" valign="top" width="128">
-      <a href="https://learn.microsoft.com/api/credentials/share/en-us/teun/625C67A98B080586?sharingId=7D79CCE80834A082">
+      <a href="https://oaipartnernetwork.credential.net/466108f2-c6ef-46be-877b-b53612603dd4#acc.fZeLYXUq">
         <img alt="OpenAI Cyber Deployment Practitioner" src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/204254308" height="128" width="128"><br>
         OpenAI Cyber Deployment Practitioner
       </a>
